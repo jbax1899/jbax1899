@@ -6,9 +6,7 @@ My projects tend to grow out of things I'm curious about or problems I've encoun
 
 ---
 
-## My work
-
-### [Footnote](https://github.com/footnote-ai/footnote)
+### Footnote
 
 An open-source AI assistant with response provenance and controls over memory, tools, and spending.
 
@@ -16,7 +14,7 @@ An open-source AI assistant with response provenance and controls over memory, t
 
 ---
 
-### [Richmond Meetings](https://github.com/jbax1899/cdp-richmond-indiana)
+### Richmond Meetings
 
 Richmond and Wayne County public meetings, made searchable. Video playback, auto-generated transcripts, full-text search across years of records. Built on the Council Data Project open infrastructure. Currently working on bringing it to local government as an official tool.
 
@@ -24,18 +22,8 @@ Richmond and Wayne County public meetings, made searchable. Video playback, auto
 
 ---
 
-### [MediaBox](https://www.jordanmakes.dev/blog/mediabox)
+### MediaBox
 
-A portable offline server in a Pelican case. Plug in locally and you get Wikipedia, ebooks, educational tools, video streaming, and on-device AI — no internet needed. Low power draw, optional solar charging. Aimed at off-grid use and places without reliable internet.
+A portable offline server in a Pelican case. Connect over WiFi for Wikipedia, ebooks, educational tools, video streaming, and AI — no internet needed. Low power draw with solar charging for off-grid and unreliable internet.
 
----
-
-## Background
-
-```
-Languages   TypeScript / JS · Java · Python · C# · C++ · SQL
-Tools       Node.js · React · Docker · Fly.io · Linux · GitHub Actions · OpenAI API
-Other       Raspberry Pi, DC electronics, basic RF (SDR)
-```
-
-Supplemental Instructor for CS at Indiana University Online since 2023.
+**[Source](https://github.com/jbax1899/MediaBox-public)**
