@@ -16,7 +16,7 @@ An open-source AI assistant with response provenance and controls over memory, t
 
 ### Richmond Meetings
 
-Richmond and Wayne County public meetings, made searchable. Video playback, auto-generated transcripts, full-text search across years of records. Built on the Council Data Project open infrastructure. Currently working on bringing it to local government as an official tool.
+Richmond and Wayne County public meetings made searchable through auto-generated transcripts and full-text search across years of records. Built on top of the Council Data Project.
 
 **[Site](https://richmondmeetings.jordanmakes.dev)** · **[Source](https://github.com/jbax1899/cdp-richmond-indiana)**
 
@@ -24,6 +24,6 @@ Richmond and Wayne County public meetings, made searchable. Video playback, auto
 
 ### MediaBox
 
-A portable offline server in a Pelican case. Connect over WiFi for Wikipedia, ebooks, educational tools, video streaming, and AI — no internet needed. Low power draw with solar charging for off-grid and unreliable internet.
+A portable offline server in a tough case. Connect over WiFi for Wikipedia, ebooks, educational tools, video streaming, and AI — no internet needed. Low power draw with solar charging for off-grid and unreliable internet.
 
 **[Source](https://github.com/jbax1899/MediaBox-public)**
