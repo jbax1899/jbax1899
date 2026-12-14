@@ -1,14 +1,14 @@
 ## Hi, I'm Jordan
 
-Full-stack developer based in Indiana. I work mostly in TypeScript but I've built things in Java, Python, C#, and C++ too. I like projects where there's a real problem to solve and a real person at the other end of it.
+I'm a developer based in Indiana with a background in informatics. Much of my recent work involves AI transparency, self-hosted infrastructure, and building systems that keep people in control over the technology they use.
 
-🌐 [jordanmakes.dev](https://www.jordanmakes.dev)
+🌐 [Portfolio](https://www.jordanmakes.dev) · [Blog](https://blog.jordanmakes.dev)
 
 ---
 
-## Featured Projects
+## My work
 
-### [Footnote](https://github.com/footnote-ai/footnote) &nbsp;
+### [Footnote](https://github.com/footnote-ai/footnote)
 
 An AI assistant where every response carries a trace of what shaped it — confidence level, sources, active constraints.
 
